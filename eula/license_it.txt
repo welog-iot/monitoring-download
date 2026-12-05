@@ -1,0 +1,40 @@
+﻿CONTRATTO DI LICENZA D'USO PER L'UTENTE FINALE - WeLog Monitoring
+Ultimo aggiornamento: 5 dicembre 2026
+
+Leggi attentamente il presente contratto. Installando o utilizzando WeLog Monitoring (il "Software") accetti i presenti termini. Se non li accetti, non installare né utilizzare il Software.
+
+1. Titolare
+Il Software è di proprietà di Welog S.R.L. ("Welog") ed è protetto dalle leggi sul diritto d'autore. Tutti i diritti non espressamente concessi con il presente contratto sono riservati.
+
+2. Licenza gratuita
+Welog ti concede una licenza gratuita, non esclusiva e non trasferibile per installare e utilizzare il Software su qualsiasi numero di dispositivi, per scopi personali o professionali. Non è richiesta alcuna registrazione.
+
+3. Limitazioni
+Non puoi: (a) vendere, noleggiare, concedere in sublicenza o distribuire il Software a terzi, se non indicando la pagina di download ufficiale; (b) modificare, decompilare o disassemblare il Software, salvo nei limiti in cui la legge lo consenta espressamente; (c) rimuovere o alterare avvisi di copyright o marchi.
+
+4. Funzionalità a pagamento
+Welog può introdurre in futuro funzionalità facoltative a pagamento. Il loro acquisto sarà regolato da condizioni separate, che ti verranno presentate prima dell'acquisto.
+
+5. Aggiornamenti
+Il Software verifica a ogni avvio la disponibilità di nuove versioni e le installa automaticamente alla chiusura. Il presente contratto si applica anche agli aggiornamenti.
+
+6. Dati
+Il Software non richiede un account e non raccoglie dati personali: impostazioni e misure restano sul tuo dispositivo. Per verificare e scaricare gli aggiornamenti il Software si collega ai server di GitHub (GitHub, Inc.), che ricevono il tuo indirizzo IP secondo la propria informativa sulla privacy.
+
+7. Uso dei risultati
+Il Software stima la deformata di una campata a partire dalle misure inserite o lette dai sensori. I risultati dipendono dalla qualità delle misure, dalla posizione dei sensori e dallo schema statico scelto, e devono essere verificati da un tecnico qualificato. Il Software non sostituisce il giudizio professionale né le verifiche previste dalle norme applicabili e non deve essere usato come unico fondamento per decisioni sulla sicurezza di una struttura.
+
+8. Esclusione di garanzia
+Nei limiti consentiti dalla legge, il Software è fornito gratuitamente "così com'è", senza garanzie di alcun tipo, espresse o implicite, incluse quelle di commerciabilità, idoneità a uno scopo particolare e assenza di errori.
+
+9. Limitazione di responsabilità
+Nei limiti consentiti dalla legge, Welog non è responsabile di danni indiretti, incidentali o consequenziali, né della perdita di dati, di profitti o dell'interruzione dell'attività derivanti dall'uso o dall'impossibilità di usare il Software. Restano ferme le responsabilità che non possono essere escluse per legge, comprese quelle per dolo o colpa grave.
+
+10. Cessazione
+La licenza cessa automaticamente se violi i presenti termini; in tal caso devi disinstallare il Software.
+
+11. Modifiche
+Welog può modificare i presenti termini; la nuova versione si applica alle versioni del Software distribuite successivamente.
+
+12. Legge applicabile
+Il presente contratto è regolato dalla legge italiana. Sono fatti salvi i diritti inderogabili riconosciuti ai consumatori dalla legge del paese di residenza.

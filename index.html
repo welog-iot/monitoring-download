@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="it" data-lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>WeLog Monitoring – Download</title>
+  <meta name="description" content="WeLog Monitoring per Windows: deformata delle campate da ponte a partire dagli inclinometri. Gratuito, senza registrazione.">
+  <link rel="icon" href="icon.svg" type="image/svg+xml">
+  <style>
+    :root {
+      color-scheme: light dark;
+      --text: #0A0E14; --muted: #60646C; --bg: #FFFFFF; --panel: #F0F0F3;
+      --border: #D8DAE0; --accent: #0274DF; --accent-soft: #E6F2FE; --on-accent: #FFFFFF;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --text: #FFFFFF; --muted: #B0B4BA; --bg: #0A0E14; --panel: #17191C;
+        --border: #2E3135; --accent: #3C9FFE; --accent-soft: #16243A; --on-accent: #0A0E14;
+      }
+    }
+    * { box-sizing: border-box; }
+    html[data-lang="it"] [data-l="en"], html[data-lang="en"] [data-l="it"] { display: none !important; }
+    body {
+      margin: 0; background: var(--bg); color: var(--text);
+      font: 16px/1.55 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    }
+    main, footer { max-width: 760px; margin: 0 auto; padding: 0 24px; }
+    a { color: var(--accent); }
+    .lang { display: flex; justify-content: flex-end; gap: 4px; max-width: 760px; margin: 0 auto; padding: 16px 24px 0; }
+    .lang button {
+      font: inherit; font-size: 14px; color: var(--muted); background: none;
+      border: 1px solid transparent; border-radius: 8px; padding: 4px 10px; cursor: pointer;
+    }
+    .lang button[aria-pressed="true"] { color: var(--text); border-color: var(--border); }
+    .hero { padding: 40px 0 48px; border-bottom: 1px solid var(--border); }
+    .hero img { width: 64px; height: 64px; display: block; margin-bottom: 20px; }
+    h1 { font-size: 40px; line-height: 1.1; margin: 0 0 8px; letter-spacing: -0.02em; }
+    .tagline { font-size: 19px; color: var(--muted); margin: 0 0 28px; max-width: 34em; }
+    .download {
+      display: inline-flex; align-items: center; gap: 10px; text-decoration: none;
+      background: var(--accent); color: var(--on-accent); font-weight: 600; font-size: 17px;
+      padding: 14px 24px; border-radius: 12px;
+    }
+    .download:hover { filter: brightness(1.08); }
+    .download:focus-visible, .lang button:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
+    .meta { color: var(--muted); font-size: 14px; margin: 14px 0 0; }
+    section { padding: 36px 0; border-bottom: 1px solid var(--border); }
+    h2 { font-size: 20px; margin: 0 0 14px; }
+    ul.features { list-style: none; padding: 0; margin: 0; display: grid; gap: 12px; grid-template-columns: repeat(2, 1fr); }
+    @media (max-width: 560px) { ul.features { grid-template-columns: 1fr; } }
+    ul.features li { background: var(--panel); border-radius: 12px; padding: 14px 16px; }
+    ul.features strong { display: block; }
+    ol { padding-left: 22px; margin: 0; }
+    ol li { margin-bottom: 8px; }
+    .note { background: var(--accent-soft); border-radius: 12px; padding: 12px 16px; margin: 16px 0 0; }
+    footer { padding: 28px 24px 48px; color: var(--muted); font-size: 14px; }
+    footer a { color: inherit; }
+  </style>
+</head>
+<body>
+  <nav class="lang" aria-label="Lingua / Language">
+    <button type="button" data-set-lang="it" aria-pressed="true">Italiano</button>
+    <button type="button" data-set-lang="en" aria-pressed="false">English</button>
+  </nav>
+  <main>
+    <div class="hero">
+      <img src="icon.svg" alt="">
+      <h1>WeLog Monitoring</h1>
+      <p class="tagline" data-l="it">Calcola la deformata di una campata da ponte a partire dagli angoli misurati dagli inclinometri, letti dal vivo dai sensori USB o inseriti a mano.</p>
+      <p class="tagline" data-l="en">Computes the deflection of a bridge span from the angles measured by inclinometers, read live from the USB sensors or typed in by hand.</p>
+      <a class="download" href="https://github.com/welog-iot/monitoring-download/releases/latest/download/WeLog-Monitoring-Setup.exe">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v13M6 11l6 6 6-6M4 21h16"/></svg>
+        <span data-l="it">Scarica per Windows</span><span data-l="en">Download for Windows</span>
+      </a>
+      <p class="meta">
+        <span id="version"></span>
+        <span data-l="it">Windows 10 e 11 (64 bit) · Gratuito, senza registrazione ·</span>
+        <span data-l="en">Windows 10 and 11 (64-bit) · Free, no sign-up ·</span>
+        <a href="https://github.com/welog-iot/monitoring-download/releases"><span data-l="it">Novità e versioni precedenti</span><span data-l="en">What's new and earlier versions</span></a>
+      </p>
+    </div>
+
+    <section>
+      <h2><span data-l="it">Cosa fa</span><span data-l="en">What it does</span></h2>
+      <ul class="features">
+        <li>
+          <strong><span data-l="it">Sensori dal vivo</span><span data-l="en">Live sensors</span></strong>
+          <span data-l="it">Legge fino a 8 inclinometri USB, con azzeramento e avviso se i dati non arrivano.</span>
+          <span data-l="en">Reads up to 8 USB inclinometers, with zeroing and a warning when data stops arriving.</span>
+        </li>
+        <li>
+          <strong><span data-l="it">Schemi statici</span><span data-l="en">Support schemes</span></strong>
+          <span data-l="it">Campata isostatica, iperstatica o di riva.</span>
+          <span data-l="en">Simply supported, continuous or abutment end span.</span>
+        </li>
+        <li>
+          <strong><span data-l="it">Inserimento manuale</span><span data-l="en">Manual input</span></strong>
+          <span data-l="it">Digita gli angoli misurati e vedi subito il risultato.</span>
+          <span data-l="en">Type the measured angles and see the result immediately.</span>
+        </li>
+        <li>
+          <strong><span data-l="it">Tutto sul tuo PC</span><span data-l="en">Everything on your PC</span></strong>
+          <span data-l="it">Nessun account; impostazioni e misure restano sul computer. In italiano e in inglese.</span>
+          <span data-l="en">No account; settings and measurements stay on your computer. In Italian and English.</span>
+        </li>
+      </ul>
+    </section>
+
+    <section>
+      <h2><span data-l="it">Installazione</span><span data-l="en">Installation</span></h2>
+      <ol data-l="it">
+        <li>Scarica il programma di installazione e aprilo.</li>
+        <li>Se Windows mostra «Windows ha protetto il PC», fai clic su «Ulteriori informazioni» e poi su «Esegui comunque».</li>
+        <li>Accetta il contratto di licenza e scegli dove installare l'app.</li>
+        <li>Collega i sensori USB e apri WeLog Monitoring dal menu Start.</li>
+      </ol>
+      <ol data-l="en">
+        <li>Download the installer and open it.</li>
+        <li>If Windows shows “Windows protected your PC”, click “More info” and then “Run anyway”.</li>
+        <li>Accept the license agreement and choose where to install the app.</li>
+        <li>Connect the USB sensors and open WeLog Monitoring from the Start menu.</li>
+      </ol>
+      <p class="note" data-l="it">L'app si aggiorna da sola: le nuove versioni vengono scaricate in background e installate quando la chiudi.</p>
+      <p class="note" data-l="en">The app updates itself: new versions are downloaded in the background and installed when you close it.</p>
+    </section>
+
+    <section>
+      <h2>Privacy</h2>
+      <p data-l="it">WeLog Monitoring non richiede un account e non raccoglie dati personali. L'app si collega solo a GitHub, dove sono pubblicate le nuove versioni, per verificare e scaricare gli aggiornamenti. Questa pagina non usa cookie né strumenti di analisi.</p>
+      <p data-l="en">WeLog Monitoring does not require an account and does not collect personal data. The app only connects to GitHub, where new versions are published, to check for and download updates. This page uses no cookies or analytics.</p>
+    </section>
+  </main>
+  <footer>
+    <span data-l="it"><a href="eula/license_it.txt">Contratto di licenza</a> · <a href="eula/license_en.txt">License agreement (English)</a></span>
+    <span data-l="en"><a href="eula/license_en.txt">License agreement</a> · <a href="eula/license_it.txt">Italian original</a></span>
+    <br>© 2026 Welog S.R.L.
+  </footer>
+  <script>
+    (function () {
+      var root = document.documentElement;
+      var buttons = document.querySelectorAll('[data-set-lang]');
+      function setLang(lang) {
+        root.setAttribute('data-lang', lang);
+        root.setAttribute('lang', lang);
+        buttons.forEach(function (b) { b.setAttribute('aria-pressed', String(b.getAttribute('data-set-lang') === lang)); });
+      }
+      buttons.forEach(function (b) { b.addEventListener('click', function () { setLang(b.getAttribute('data-set-lang')); }); });
+      var preferred = (navigator.languages && navigator.languages[0]) || navigator.language || 'it';
+      setLang(/^it\b/i.test(preferred) ? 'it' : 'en');
+
+      // Shows the latest version next to the download button; the page works without it.
+      fetch('https://api.github.com/repos/welog-iot/monitoring-download/releases/latest')
+        .then(function (r) { return r.ok ? r.json() : null; })
+        .then(function (release) {
+          if (!release || !release.tag_name) return;
+          var version = release.tag_name.replace(/^v/, '');
+          document.getElementById('version').innerHTML =
+            '<span data-l="it">Versione ' + version + ' ·</span><span data-l="en">Version ' + version + ' ·</span>';
+        })
+        .catch(function () {});
+    })();
+  </script>
+</body>
+</html>
