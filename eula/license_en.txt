@@ -1,9 +1,9 @@
-﻿END-USER LICENSE AGREEMENT - WeLog Monitoring
+﻿END-USER LICENSE AGREEMENT - Welog Monitoring
 Last updated: 5 December 2026
 
 This is a translation of the Italian original; if they differ, the Italian version prevails.
 
-Please read this agreement carefully. By installing or using WeLog Monitoring (the "Software") you accept these terms. If you do not accept them, do not install or use the Software.
+Please read this agreement carefully. By installing or using Welog Monitoring (the "Software") you accept these terms. If you do not accept them, do not install or use the Software.
 
 1. Owner
 The Software is owned by Welog S.R.L. ("Welog") and is protected by copyright law. All rights not expressly granted by this agreement are reserved.

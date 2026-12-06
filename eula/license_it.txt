@@ -1,7 +1,7 @@
-﻿CONTRATTO DI LICENZA D'USO PER L'UTENTE FINALE - WeLog Monitoring
+﻿CONTRATTO DI LICENZA D'USO PER L'UTENTE FINALE - Welog Monitoring
 Ultimo aggiornamento: 5 dicembre 2026
 
-Leggi attentamente il presente contratto. Installando o utilizzando WeLog Monitoring (il "Software") accetti i presenti termini. Se non li accetti, non installare né utilizzare il Software.
+Leggi attentamente il presente contratto. Installando o utilizzando Welog Monitoring (il "Software") accetti i presenti termini. Se non li accetti, non installare né utilizzare il Software.
 
 1. Titolare
 Il Software è di proprietà di Welog S.R.L. ("Welog") ed è protetto dalle leggi sul diritto d'autore. Tutti i diritti non espressamente concessi con il presente contratto sono riservati.
