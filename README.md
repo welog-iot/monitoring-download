@@ -1,11 +1,11 @@
 # Welog Monitoring – downloads
 
-Public download page and releases of **Welog Monitoring**, the Windows app by
-Welog S.R.L. that computes the deflection of a bridge span from inclinometer
+Public download page and releases of **Welog Monitoring**, the Windows and
+Linux app by Welog S.R.L. that computes the deflection of a bridge span from inclinometer
 readings. The app is free and needs no account.
 
 **[Download the latest version for Windows](https://github.com/welog-iot/monitoring-download/releases/latest/download/Welog-Monitoring-Setup.exe)**
-· [Download page](https://welog-iot.github.io/monitoring-download/)
+· [Download page, also for Linux](https://welog-iot.github.io/monitoring-download/)
 · [All releases](https://github.com/welog-iot/monitoring-download/releases)
 
 The app is proprietary software, distributed free of charge under its
@@ -16,9 +16,10 @@ This repository contains no source code.
 
 - **Releases** are created automatically by the private source repository's
   release workflow when a version tag is pushed there. Don't edit or delete
-  release assets by hand: installed apps read `latest.yml` to update themselves,
-  and the download button links to `Welog-Monitoring-Setup.exe` of the latest
-  release.
+  release assets by hand: installed apps read `latest.yml` (Windows) and
+  `latest-linux.yml` (Linux) to update themselves, and the download buttons link
+  to `Welog-Monitoring-Setup.exe` and `Welog-Monitoring.AppImage` of the latest
+  release. The page hides the Linux parts if that release has no AppImage.
 - **The page** is `index.html`, served by GitHub Pages from the `main` branch.
   It has no build step, no cookies and no analytics.
 - **The license texts** in `eula/` are copies of `desktop/build/license_*.txt`
