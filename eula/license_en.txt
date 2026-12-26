@@ -1,5 +1,5 @@
 ﻿END-USER LICENSE AGREEMENT - Welog Monitoring
-Last updated: 5 December 2026
+Last updated: 26 December 2026
 
 This is a translation of the Italian original; if they differ, the Italian version prevails.
 
@@ -18,7 +18,7 @@ You may not: (a) sell, rent, sublicense or distribute the Software to third part
 Welog may introduce optional paid features in the future. Their purchase will be governed by separate terms, presented to you before purchase.
 
 5. Updates
-The Software checks for new versions on every launch and installs them automatically when it is closed. This agreement also applies to updates.
+The Software checks for new versions on every launch and may download them in the background. Installation and restart require user confirmation. This agreement also applies to updates.
 
 6. Data
 The Software does not require an account and does not collect personal data: settings and measurements stay on your device. To check for and download updates, the Software connects to the servers of GitHub (GitHub, Inc.), which receive your IP address under their own privacy statement.

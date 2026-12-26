@@ -1,5 +1,5 @@
 ﻿CONTRATTO DI LICENZA D'USO PER L'UTENTE FINALE - Welog Monitoring
-Ultimo aggiornamento: 5 dicembre 2026
+Ultimo aggiornamento: 26 dicembre 2026
 
 Leggi attentamente il presente contratto. Installando o utilizzando Welog Monitoring (il "Software") accetti i presenti termini. Se non li accetti, non installare né utilizzare il Software.
 
@@ -16,7 +16,7 @@ Non puoi: (a) vendere, noleggiare, concedere in sublicenza o distribuire il Soft
 Welog può introdurre in futuro funzionalità facoltative a pagamento. Il loro acquisto sarà regolato da condizioni separate, che ti verranno presentate prima dell'acquisto.
 
 5. Aggiornamenti
-Il Software verifica a ogni avvio la disponibilità di nuove versioni e le installa automaticamente alla chiusura. Il presente contratto si applica anche agli aggiornamenti.
+Il Software verifica a ogni avvio la disponibilità di nuove versioni e può scaricarle in background. L’installazione e il riavvio richiedono la conferma dell’utente. Il presente contratto si applica anche agli aggiornamenti.
 
 6. Dati
 Il Software non richiede un account e non raccoglie dati personali: impostazioni e misure restano sul tuo dispositivo. Per verificare e scaricare gli aggiornamenti il Software si collega ai server di GitHub (GitHub, Inc.), che ricevono il tuo indirizzo IP secondo la propria informativa sulla privacy.
