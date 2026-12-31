@@ -5,7 +5,7 @@ Linux app by Welog S.R.L. that computes the deflection of a bridge span from inc
 readings. The app is free and needs no account.
 
 **[Download the latest version for Windows](https://github.com/welog-iot/monitoring-download/releases/latest/download/Welog-Monitoring-Setup.exe)**
-· [Download page, also for Linux](https://welog-iot.github.io/monitoring-download/)
+· [Download page, also for Linux](https://download.welog.cloud/)
 · [All releases](https://github.com/welog-iot/monitoring-download/releases)
 
 The app is proprietary software, distributed free of charge under its
